@@ -16,3 +16,6 @@ rustup default nightly-2020-10-05
 # 配置Wasm工具链
 rustup target add wasm32-unknown-unknown --toolchain nightly-2020-10-05
 ```
+
+# 参考
+https://substrate.dev/docs/en/knowledgebase/getting-started/
