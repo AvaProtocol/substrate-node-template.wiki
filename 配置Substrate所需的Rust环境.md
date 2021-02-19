@@ -1,8 +1,7 @@
 # STEP1: 安装依赖
-sudo apt update
-
-\# May prompt for location information
-sudo apt install -y cmake pkg-config libssl-dev git build-essential clang libclang-dev curl libz-dev
+```sudo apt update
+# May prompt for location information
+sudo apt install -y cmake pkg-config libssl-dev git build-essential clang libclang-dev curl libz-dev```
 
 # STEP2: 安装Rust
 
