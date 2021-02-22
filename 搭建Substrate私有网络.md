@@ -1,5 +1,6 @@
 # 前置条件
 完成substrate node template编译
+
 https://github.com/Forgelabs/substrate-node-template/wiki/%E7%BC%96%E8%AF%91%E5%B9%B6%E8%BF%90%E8%A1%8Csubstrate-node-template%E5%B7%A5%E7%A8%8B
 
 # 生成节点key
