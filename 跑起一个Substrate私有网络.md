@@ -243,3 +243,11 @@ Local node identity is: 12D3KooWQa2M77x2hFviVAFLHt9pMUYQVC93fdiVMKDbL3XvYSzj
   ]
 }
 ```
+
+```
+curl http://178.128.102.21:9933 -H "Content-Type:application/json;charset=utf-8" -d "@keys/1a.json"
+curl http://178.128.102.21:9933 -H "Content-Type:application/json;charset=utf-8" -d "@keys/1g.json"
+curl http://178.128.102.21:9934 -H "Content-Type:application/json;charset=utf-8" -d "@keys/2a.json"
+curl http://178.128.102.21:9934 -H "Content-Type:application/json;charset=utf-8" -d "@keys/2g.json"
+```
+
