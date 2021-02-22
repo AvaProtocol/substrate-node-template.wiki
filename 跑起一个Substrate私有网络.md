@@ -202,21 +202,21 @@ Local node identity is: 12D3KooWQa2M77x2hFviVAFLHt9pMUYQVC93fdiVMKDbL3XvYSzj
 }
 ```
 
-1a.json
+1g.json
 ```
 {
   "jsonrpc":"2.0",
   "id":1,
   "method":"author_insertKey",
   "params": [
-    "aura",
+    "gran",
     "infant salmon buzz patrol maple subject turtle cute legend song vital leisure",
-    "0x0a11c9bcc81f8bd314e80bc51cbfacf30eaeb57e863196a79cccdc8bf4750d21"
+    "0x1a0e2bf1e0195a1f5396c5fd209a620a48fe90f6f336d89c89405a0183a857a3"
   ]
 }
 ```
 
-1a.json
+2a.json
 ```
 {
   "jsonrpc":"2.0",
@@ -224,8 +224,22 @@ Local node identity is: 12D3KooWQa2M77x2hFviVAFLHt9pMUYQVC93fdiVMKDbL3XvYSzj
   "method":"author_insertKey",
   "params": [
     "aura",
-    "infant salmon buzz patrol maple subject turtle cute legend song vital leisure",
-    "0x0a11c9bcc81f8bd314e80bc51cbfacf30eaeb57e863196a79cccdc8bf4750d21"
+    "paper next author index wedding frost voice mention fetch waste march tilt",
+    "0x74cca68a32156615a5923c67024db70da5e7ed36e70c8cd5bcf3556df152bb6d"
+  ]
+}
+```
+
+2g.json
+```
+{
+  "jsonrpc":"2.0",
+  "id":1,
+  "method":"author_insertKey",
+  "params": [
+    "gran",
+    "paper next author index wedding frost voice mention fetch waste march tilt",
+    "0x0fe9065f6450c5501df3efa6b13958949cb4b81a2147d68c14ad25366be1ccb4"
   ]
 }
 ```
