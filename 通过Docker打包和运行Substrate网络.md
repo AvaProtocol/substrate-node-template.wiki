@@ -324,3 +324,23 @@ Sep 24 13:37:34.486  INFO 🔍 Discovered new external address for our node: /ip
 Sep 24 13:37:36.593  INFO ✨ Imported #24 (0xa7e8…7596)    
 Sep 24 13:37:38.976  INFO 💤 Idle (1 peers), best: #24 (0xa7e8…7596), finalized #22 (0x753e…ddb0), ⬇ 1.5kiB/s ⬆ 1.5kiB/s
 ```
+
+# 让docker container后台运行
+## 启动node01和node02
+```
+docker-compose up -d node01
+docker-compose up -d node02
+```
+## 查看containers
+```
+docker ps -a
+
+CONTAINER ID   IMAGE         COMMAND                  CREATED        STATUS                    PORTS                                                                      NAMES
+16277fbe5ff4   open-grant    "bash -c './target/r…"   6 hours ago    Up 6 seconds              0.0.0.0:7733->9933/tcp, 0.0.0.0:7744->9944/tcp, 0.0.0.0:30111->30333/tcp   open-grant-node02
+776d81f191c3   open-grant    "bash -c './target/r…"   6 hours ago    Up 9 seconds              0.0.0.0:9933->9933/tcp, 0.0.0.0:9944->9944/tcp, 0.0.0.0:30333->30333/tcp   open-grant-node01
+```
+
+## 查看container的打印信息
+```
+docker logs --tail=10 -f  776d81f191c3
+```
