@@ -35,7 +35,8 @@ Feb 22 03:38:18.249  INFO 〽️ Prometheus server started at 127.0.0.1:9615
 ```
 
 上面的打印信息里有一行
+```
 Database: RocksDb at /root/.local/share/node-template/chains/dev/db
-
+```
 数据存储目录是在/root/.local/share/node-template，如果需要清空数据，则把这个目录删除即可。
 
