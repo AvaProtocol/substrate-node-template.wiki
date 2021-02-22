@@ -44,13 +44,13 @@ subkey inspect --scheme ed25519 "paper next author index wedding frost voice men
 ```
 
 # 创建自定义链规范
-与其完全从头编写我们的链规范，不如对我们以前使用的进行一些修改。首先，我们需要将本地的链规范导出到名为的文件中 customSpec.json。
+首先，我们需要将本地的链规范导出到名为customSpec.json的文件中。
 ```
 # Export the local chainspec to json
 ./target/release/node-template build-spec --disable-default-bootnode --chain local > customSpec.json
 2020-05-28 13:29:05 Building chain spec
 ```
-文件类似这样
+文件内容如下
 ```
 {
   //-- snip --
@@ -93,17 +93,17 @@ subkey inspect --scheme ed25519 "paper next author index wedding frost voice men
 ],
 
 "palletGrandpa": {
-        "authorities": [
-          [
-            "5CesK3uTmn4NGfD3oyGBd1jrp4EfRyYdtqL3ERe9SXv8jUHb",
-            1
-          ],
-          [
-            "5CRZoFgJs4zLzCCAGoCUUs2MRmuD5BKAh17pWtb62LMoCi9h",
-            1
-          ]
-        ]
-      },
+  "authorities": [
+    [
+      "5CesK3uTmn4NGfD3oyGBd1jrp4EfRyYdtqL3ERe9SXv8jUHb",
+      1
+    ],
+    [
+      "5CRZoFgJs4zLzCCAGoCUUs2MRmuD5BKAh17pWtb62LMoCi9h",
+      1
+    ]
+  ]
+},
 ```
 
 准备好链规范文件customSpec.json后，将其转换为customSpecRaw.json。
