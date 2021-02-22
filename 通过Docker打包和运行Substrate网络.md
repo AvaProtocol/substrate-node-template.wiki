@@ -326,7 +326,7 @@ Sep 24 13:37:38.976  INFO 💤 Idle (1 peers), best: #24 (0xa7e8…7596), finali
 ```
 
 # 让docker container后台运行
-## 启动node01和node02
+## 后台运行的方式启动node01和node02
 ```
 docker-compose up -d node01
 docker-compose up -d node02
