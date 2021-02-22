@@ -108,8 +108,9 @@ subkey inspect --scheme ed25519 "paper next author index wedding frost voice men
 ```
 
 准备好链规范文件customSpec.json后，将其转换为customSpecRaw.json。
+```
 ./target/release/node-template build-spec --chain=customSpec.json --raw --disable-default-bootnode > customSpecRaw.json
-
+```
 这个customSpecRaw.json要保存起来，分享给别人。
 
 # 跑起来两个节点
