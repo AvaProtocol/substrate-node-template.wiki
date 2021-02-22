@@ -6,7 +6,9 @@ https://github.com/Forgelabs/substrate-node-template/wiki/%E7%BC%96%E8%AF%91%E5%
 参与区块链的节点需要自己的key，我们接下来要跑两个节点，需要生成两个key。
 
 先将subkey这个工具安装到系统里
+```
 cargo install --force subkey --git https://github.com/paritytech/substrate --version 2.0.0 --locked
+```
 
 为第一个节点生成生成sr25519和ed25519的key
 ```
@@ -88,7 +90,20 @@ subkey inspect --scheme ed25519 "paper next author index wedding frost voice men
 "authorities": [
    "5CHucvTwrPg8L2tjneVoemApqXcUaEdUDsCEPyE7aDwrtR8D",
    "5EhrCtDaQRYjVbLi7BafbGpFqcMhjZJdu8eW8gy6VRXh6HDp"
-]
+],
+
+"palletGrandpa": {
+        "authorities": [
+          [
+            "5CesK3uTmn4NGfD3oyGBd1jrp4EfRyYdtqL3ERe9SXv8jUHb",
+            1
+          ],
+          [
+            "5CRZoFgJs4zLzCCAGoCUUs2MRmuD5BKAh17pWtb62LMoCi9h",
+            1
+          ]
+        ]
+      },
 ```
 
 
