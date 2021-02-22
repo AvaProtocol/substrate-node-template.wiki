@@ -252,3 +252,21 @@ curl http://178.128.102.21:9934 -H "Content-Type:application/json;charset=utf-8"
 curl http://178.128.102.21:9934 -H "Content-Type:application/json;charset=utf-8" -d "@keys/2g.json"
 ```
 
+重启节点，从打印信息得知出块和确认块都正常了。
+```
+Sep 24 13:37:33.863  INFO Substrate Node    
+Sep 24 13:37:33.864  INFO ✌️  version 2.0.0-24da767-x86_64-linux-gnu    
+Sep 24 13:37:33.864  INFO ❤️  by Substrate DevHub <https://github.com/substrate-developer-hub>, 2017-2020    
+Sep 24 13:37:33.864  INFO 📋 Chain specification: Local Testnet    
+Sep 24 13:37:33.864  INFO 🏷  Node name: MyNode02    
+Sep 24 13:37:33.864  INFO 👤 Role: AUTHORITY    
+Sep 24 13:37:33.864  INFO 💾 Database: RocksDb at /tmp/node02/chains/local_testnet/db    
+Sep 24 13:37:33.864  INFO ⛓  Native runtime: node-template-1 (node-template-1.tx1.au1)    
+Sep 24 13:37:33.918  WARN Using default protocol ID "sup" because none is configured in the chain specs    
+Sep 24 13:37:33.918  INFO 🏷  Local node identity is: 12D3KooWBHwymjRsTipVZbGqiZV2rtxJiwTjLzPKZ7rYMsa9poUn (legacy representation: 12D3KooWBHwymjRsTipVZbGqiZV2rtxJiwTjLzPKZ7rYMsa9poUn)    
+Sep 24 13:37:33.942  INFO 📦 Highest known block at #23    
+Sep 24 13:37:33.973  INFO Listening for new connections on 127.0.0.1:9945.    
+Sep 24 13:37:34.486  INFO 🔍 Discovered new external address for our node: /ip4/127.0.0.1/tcp/30334/p2p/12D3KooWBHwymjRsTipVZbGqiZV2rtxJiwTjLzPKZ7rYMsa9poUn    
+Sep 24 13:37:36.593  INFO ✨ Imported #24 (0xa7e8…7596)    
+Sep 24 13:37:38.976  INFO 💤 Idle (1 peers), best: #24 (0xa7e8…7596), finalized #22 (0x753e…ddb0), ⬇ 1.5kiB/s ⬆ 1.5kiB/s
+```
